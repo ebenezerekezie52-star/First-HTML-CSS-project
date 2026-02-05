@@ -1,0 +1,145 @@
+ * {
+    margin: 0;
+    padding: 0;
+ }
+ .imgBox {
+    background-image: url("BIMG.jpg");
+    width: 700px;
+    padding: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-top-right-radius: 5000px;
+ }
+ .Container {
+    display: flex;
+    gap: 40px;
+    border: 1px solid white;
+    margin-top: 130px;
+    margin-left: 5px;
+    margin-right: 5px;
+    box-shadow: 0px 0px 25px gray;
+ }
+ h1 {
+    padding-top: 10px;
+    padding-bottom: 15px;
+ }
+ .usernameDiv input{
+    width: 320px;
+    height: 30px;
+    border-radius: 8px;
+ }
+ .btn {
+    margin-left: 115px;
+    height: 30px;
+    width: 130px;
+    background-color: green;
+    color: white;
+    border-radius: 7px;
+    border: 1px solid green;
+    cursor: pointer;
+ }
+ .browseDiv {
+    padding-top: 9px;
+    display: flex;
+ }
+ .btn-label {
+ }
+.emailDiv input {
+    width: 320px;
+    height: 30px;
+    border-radius: 8px;
+    margin-top: 7px;
+}
+.passwordDiv input {
+    width: 320px;
+    height: 30px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+.RegisterBtn{
+    background-color: green;
+    color: white;
+    width: 310px;
+    margin-top: 13px;
+    margin-left: 3;
+    height: 30px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.AHAADIV {
+    padding-top: 13px;
+    padding-left: 50px;
+}
+.paragraph {
+    padding-left: 137px;
+    padding-top: 10px;
+}
+.Search input::placeholder {
+    color: black;
+}
+.Search input {
+    border: none;
+    outline: none;
+}
+.Search {
+    border: 1px solid black;
+    height: 20px;
+    width: 230px;
+    border-radius: 20px;
+    margin-left: 34px;
+    padding-top: 5px;
+    padding-bottom: 2px;
+    margin-top: 10px;
+}
+.Search i {
+    padding-left: 5px;
+    padding-right: 26px;
+}
+.BTH {
+    padding-left: 110px;
+    margin-top: 25px;
+    margin-bottom: 4px;
+}
+.BTH a {
+    color: green;
+}
+@media (max-width: 400px) {
+    .Container {
+        display: block;
+        align-items: center;
+    }
+    .imgBox {
+        height: 300px;
+        width: 381px;
+        border-top-right-radius: 0;
+    }
+    .registerBox {
+        padding-left: 30px;
+    }
+}
+@media (min-width: 401px) and (max-width: 430px) {
+    .Container {
+        display: block;
+    }
+    .imgBox {
+        height: 300px;
+        width: 417px;
+        border-top-right-radius: 0;
+    }
+    .registerBox {
+        padding-left: 50px;
+    }
+}
+@media (min-width: 431px) and (max-width: 480px) {
+    .Container {
+        display: block;
+    }
+    .imgBox {
+        height: 400px;
+        width: 468px;
+        border-top-right-radius: 0;
+    }
+    .registerBox {
+        padding-left: 80px;
+    }
+}
